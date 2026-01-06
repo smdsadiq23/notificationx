@@ -1,0 +1,67 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-05 20:26:16.373807",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "notification_name",
+  "template_name",
+  "variables_and_related_fields",
+  "whatsapp_recipients"
+ ],
+ "fields": [
+  {
+   "fieldname": "notification_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Notification Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Template Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "variables_and_related_fields",
+   "fieldtype": "Table",
+   "label": "Variables and Related Fields",
+   "options": "Whatsapp Variables"
+  },
+  {
+   "fieldname": "whatsapp_recipients",
+   "fieldtype": "Table",
+   "label": "Whatsapp Recipients",
+   "options": "Whatsapp Recipients"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-06 11:32:13.845740",
+ "modified_by": "Administrator",
+ "module": "NotificationX",
+ "name": "Whatsapp Notification",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
