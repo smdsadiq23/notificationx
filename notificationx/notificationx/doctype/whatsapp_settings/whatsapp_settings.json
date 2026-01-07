@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-06 13:00:19.593359",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "provider_endpoint_section",
+  "provider",
+  "api_base_url",
+  "api_version",
+  "timeout_seconds",
+  "is_enabled",
+  "account__sender_section",
+  "waba_id",
+  "phone_number_id",
+  "default_country_code",
+  "default_language_code",
+  "authentication_section",
+  "token",
+  "token_expires_on",
+  "token_last_updated_on",
+  "webhook_section",
+  "webhook_verify_token",
+  "webhook_secret",
+  "enable_webhook_processing",
+  "retry__queue_controls_section",
+  "max_retries",
+  "retry_backoff_seconds",
+  "send_only_on_schedule",
+  "logging_section",
+  "log_payload",
+  "log_provider_response"
+ ],
+ "fields": [
+  {
+   "fieldname": "provider_endpoint_section",
+   "fieldtype": "Section Break",
+   "label": "Provider & Endpoint"
+  },
+  {
+   "fieldname": "provider",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Provider",
+   "options": "\nMeta Cloud API\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "https://graph.facebook.com",
+   "fieldname": "api_base_url",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "API Base Url",
+   "reqd": 1
+  },
+  {
+   "fieldname": "api_version",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "API Version",
+   "reqd": 1
+  },
+  {
+   "fieldname": "timeout_seconds",
+   "fieldtype": "Int",
+   "label": "Timeout Seconds"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_enabled",
+   "fieldtype": "Check",
+   "label": "Is Enabled"
+  },
+  {
+   "fieldname": "account__sender_section",
+   "fieldtype": "Section Break",
+   "label": "Account / Sender"
+  },
+  {
+   "fieldname": "waba_id",
+   "fieldtype": "Data",
+   "label": "WABA Id",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone_number_id",
+   "fieldtype": "Data",
+   "label": "Phone Number Id",
+   "reqd": 1
+  },
+  {
+   "default": "91",
+   "fieldname": "default_country_code",
+   "fieldtype": "Data",
+   "label": "Default Country Code"
+  },
+  {
+   "default": "en",
+   "fieldname": "default_language_code",
+   "fieldtype": "Data",
+   "label": "Default Language Code"
+  },
+  {
+   "fieldname": "authentication_section",
+   "fieldtype": "Section Break",
+   "label": "Authentication"
+  },
+  {
+   "fieldname": "token_expires_on",
+   "fieldtype": "Datetime",
+   "label": "Token Expires On"
+  },
+  {
+   "fieldname": "token_last_updated_on",
+   "fieldtype": "Datetime",
+   "label": "Token Last Updated On"
+  },
+  {
+   "fieldname": "webhook_section",
+   "fieldtype": "Section Break",
+   "label": "Webhook"
+  },
+  {
+   "fieldname": "webhook_verify_token",
+   "fieldtype": "Password",
+   "label": "Webhook Verify Token"
+  },
+  {
+   "fieldname": "webhook_secret",
+   "fieldtype": "Password",
+   "label": "Webhook Secret"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_webhook_processing",
+   "fieldtype": "Check",
+   "label": "Enable Webhook Processing"
+  },
+  {
+   "fieldname": "retry__queue_controls_section",
+   "fieldtype": "Section Break",
+   "label": "Retry / Queue Controls"
+  },
+  {
+   "default": "3",
+   "fieldname": "max_retries",
+   "fieldtype": "Int",
+   "label": "Max Retries"
+  },
+  {
+   "default": "60",
+   "fieldname": "retry_backoff_seconds",
+   "fieldtype": "Int",
+   "label": "Retry BackOff Seconds"
+  },
+  {
+   "default": "0",
+   "fieldname": "send_only_on_schedule",
+   "fieldtype": "Check",
+   "label": "Send Only On Schedule"
+  },
+  {
+   "fieldname": "logging_section",
+   "fieldtype": "Section Break",
+   "label": "Logging"
+  },
+  {
+   "default": "0",
+   "fieldname": "log_payload",
+   "fieldtype": "Check",
+   "label": "Log Payload"
+  },
+  {
+   "default": "0",
+   "fieldname": "log_provider_response",
+   "fieldtype": "Check",
+   "label": "Log Provider Response"
+  },
+  {
+   "fieldname": "token",
+   "fieldtype": "Password",
+   "label": "Token",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-01-07 14:49:32.121529",
+ "modified_by": "Administrator",
+ "module": "NotificationX",
+ "name": "WhatsApp Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
