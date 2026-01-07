@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "field:template_name",
  "creation": "2026-01-05 20:26:16.373807",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -23,7 +24,8 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Template Name",
-   "reqd": 1
+   "reqd": 1,
+   "unique": 1
   },
   {
    "fieldname": "variables_and_related_fields",
@@ -41,10 +43,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-01-06 11:32:13.845740",
+ "modified": "2026-01-07 16:31:44.403316",
  "modified_by": "Administrator",
  "module": "NotificationX",
  "name": "Whatsapp Notification",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {
