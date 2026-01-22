@@ -7,7 +7,8 @@
  "engine": "InnoDB",
  "field_order": [
   "user",
-  "whatsapp_number"
+  "whatsapp_number",
+  "is_mandatory_recipient"
  ],
  "fields": [
   {
@@ -24,13 +25,21 @@
    "in_list_view": 1,
    "label": "Whatsapp Number",
    "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "0",
+   "fieldname": "is_mandatory_recipient",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Mandatory Recipient"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-01-07 15:09:45.579134",
+ "modified": "2026-01-22 11:17:33.481208",
  "modified_by": "Administrator",
  "module": "NotificationX",
  "name": "Whatsapp Recipients",
